@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**CODExHIMANSHU/CODExHIMANSHU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Python developer currently learning Data Structures & Algorithms.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🌱 Learning Python and DSA
+- 💻 Building Python projects
+- 🎯 Goal: Become a strong software developer
+- 📚 Currently improving problem-solving skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Python
+- Git & GitHub
+- Basic DSA
+
+## 📈 Current Focus
+- Solving DSA problems
+- Building Python projects
+- Learning clean coding
+
+## 📫 Connect With Me
+- GitHub: https://github.com/Codexhimanshu
